@@ -38,6 +38,9 @@ Go to the Interfaces tab and inform the `ZIF_REST_RESOURCE_READ` interface as sh
 
 ![Hello World example step #1](http://www.isinitial.org/img/HelloWorld1.jpg)
 
+Figure 3 - Implementing the interface
+
+
 **Step 2 - Implement the Interface READ method**
 
 Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~READ` with the code below.
@@ -54,6 +57,11 @@ Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~READ` wit
 
 	ENDMETHOD.
 
+![Hello World example step #2](http://www.isinitial.org/img/HelloWorld2.jpg)
+
+Figure 4 - Implementing the interface method
+
+
 **Step 3 - Test your service**
 
 Copy the URL below and paste it into your browser's address bar, replace the "host" and "port" with the hostname and port of your server and test your service.
@@ -67,6 +75,11 @@ If everything is Ok you will receive the JSON response below.
 	    code: 200,
 	    msg: "Hello World"
 	}
+
+![Hello World example step #3](http://www.isinitial.org/img/HelloWorld3.jpg)
+
+Figure 5 - Test your service
+
 
 ### Retrieving parameters
 
@@ -117,4 +130,3 @@ If everything is Ok you will receive the JSON response below.
 	    code: 200,
 	    msg: "Hello Everyone!"
 	}
-
