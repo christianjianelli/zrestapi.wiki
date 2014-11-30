@@ -29,7 +29,7 @@ Figure 2 - Activate the ICF service
 
 ### Hello World example
 
-* Step 1 - Create the Resource
+**Step 1 - Create the Resource**
 
 Go to transaction SE24 and create a new class:
 
@@ -41,18 +41,33 @@ Go to the Interfaces tab and inform the `ZIF_REST_RESOURCE_READ` interface as sh
 
 ![Hello World example step #1](http://www.isinitial.org/img/HelloWorld1.jpg)
 
-* Step 2 - Implement the Interface READ method
+**Step 2 - Implement the Interface READ method**
 
-Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~REA`D with the code below.
+Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~READ` with the code below.
 
-`METHOD zif_rest_resource_read~read.
+	METHOD zif_rest_resource_read~read.
 
-  DATA: ls_response TYPE zst_rest_response_basic.
+	  DATA: ls_response TYPE zst_rest_response_basic.
 
-  ls_response-success = 'true'.
-  ls_response-msg     = 'Hello World'.
-  ls_response-code    = 200.
+	  ls_response-success = 'true'.
+	  ls_response-msg     = 'Hello World'.
+	  ls_response-code    = 200.
 
-  e_response = ls_response.
+	  e_response = ls_response.
 
-ENDMETHOD.`
+	ENDMETHOD.
+
+**Step 3 - Test your service**
+
+Copy the URL below and paste it into your browser's address bar, replace the "host" and "port" with the hostname and port of your server and test your service.
+
+`host:port/sap/zrestapi/myApp/hello_world`
+
+If everything is Ok you will receive the JSON response below.
+
+	{
+	    success: "true",
+	    code: 200,
+	    msg: "Hello World"
+	}
+
