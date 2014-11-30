@@ -1,5 +1,3 @@
-## Usage
-
 The first thing that you have to do is to create a new service in the ICF tree. Go to the SICF transaction and create it under the SAP node like shown in figure 1.
 
 On the Handler list tab inform the class ZCL_REST_HANDLER.
