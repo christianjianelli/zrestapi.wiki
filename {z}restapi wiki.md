@@ -24,7 +24,10 @@ Figure 1 - Create the ICF service
 
 Figure 2 - Activate the ICF service
 
+
+
 ### Hello World example
+
 
 **Step 1 - Create the Resource**
 
@@ -39,6 +42,7 @@ Go to the Interfaces tab and inform the `ZIF_REST_RESOURCE_READ` interface as sh
 ![Hello World example step #1](http://www.isinitial.org/img/HelloWorld1.jpg)
 
 Figure 3 - Implementing the interface
+
 
 
 **Step 2 - Implement the Interface READ method**
@@ -62,6 +66,7 @@ Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~READ` wit
 Figure 4 - Implementing the interface method
 
 
+
 **Step 3 - Test your service**
 
 Copy the URL below and paste it into your browser's address bar, replace the "host" and "port" with the hostname and port of your server and test your service.
@@ -81,6 +86,7 @@ If everything is Ok you will receive the JSON response below.
 Figure 5 - Test your service
 
 
+
 ### Retrieving parameters
 
 Let's extend our Hello World example to say Hello to everyone!
@@ -88,6 +94,7 @@ Let's extend our Hello World example to say Hello to everyone!
 The form and/or querystring parameters sent in the HTTP request can be retrieved in two ways:
 
 1. They can be retrieved automatically by simply implementing the method GET_REQUEST_TYPE of the corresponding interface. All you have to do is to return the name of the dictionary structure to be used in the automatic value assignment. The values of the parameters are passed to the fields of the structure that have the same name. This assignment is not case-sensitive.
+
 2. Reading the internal table I_T_NVP that contains the Name/Value pairs of all form and querystring parameters of the HTTP request. This internal table is passed as an import pararameter to the CREATE / READ / UPDATE / DELETE methods of the corresponding interfaces.
 
 Let's change our Hello World example to retrieve a "NAME" parameter.
