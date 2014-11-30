@@ -1,4 +1,4 @@
-Welcome to the zrestapi wiki!
+## Welcome to the {z}restapi wiki!
 
 * [Installation](https://github.com/christianjianelli/zrestapi/wiki/Installation)
 
