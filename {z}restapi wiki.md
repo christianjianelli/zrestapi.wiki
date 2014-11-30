@@ -106,7 +106,7 @@ Now let's modify the `READ` method to receive the parameter and use it to compos
 
 	ENDMETHOD.
 
-Now, let's test our Hello World passing the "NAME" parameter.
+Now let's test our Hello World passing the "NAME" parameter.
 
 `/hello_world?name=Everyone!`
 
