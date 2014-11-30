@@ -68,3 +68,53 @@ If everything is Ok you will receive the JSON response below.
 	    msg: "Hello World"
 	}
 
+### Retrieving parameters
+
+Let's extend our Hello World example to say Hello to everyone!
+
+The form and/or querystring parameters sent in the HTTP request can be retrieved in two ways:
+
+1. They can be retrieved automatically by simply implementing the method GET_REQUEST_TYPE of the corresponding interface. All you have to do is to return the name of the dictionary structure to be used in the automatic value assignment. The values of the parameters are passed to the fields of the structure that have the same name. This assignment is not case-sensitive.
+2. Reading the internal table I_T_NVP that contains the Name/Value pairs of all form and querystring parameters of the HTTP request. This internal table is passed as an import pararameter to the CREATE / READ / UPDATE / DELETE methods of the corresponding interfaces.
+
+Let's change our Hello World example to retrieve a "NAME" parameter.
+
+First we have to implement the `GET_REQUEST_TYPE` method to return the dictionary structure name.
+
+	METHOD zif_rest_resource_read~get_request_type.
+	    r_request_type = 'ZST_HELLO_REQUEST'.
+	ENDMETHOD.
+
+Now let's modify the `READ` method to receive the parameter and use it to compose the return message.
+
+	METHOD zif_rest_resource_read~read.
+
+	  DATA: ls_request  TYPE zst_hello_request,
+	        ls_response TYPE zst_rest_response_basic.
+
+	  ls_request = i_request.
+
+	  ls_response-success = 'true'.
+
+	  CONCATENATE 'Hello' ls_request-name
+	    INTO ls_response-msg
+	    SEPARATED BY space.
+
+	  ls_response-code  = 200.
+
+	  e_response = ls_response.
+
+	ENDMETHOD.
+
+Now, let's test our Hello World passing the "NAME" parameter.
+
+`/hello_world?name=Everyone!`
+
+If everything is Ok you will receive the JSON response below.
+
+	{
+	    success: "true",
+	    code: 200,
+	    msg: "Hello Everyone!"
+	}
+
