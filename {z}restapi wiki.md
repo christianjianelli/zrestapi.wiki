@@ -1,6 +1,3 @@
-
-# {z}restapi wiki
-
 ## Installation
 
 1. **Install SAPLink** - If you already have SAPLink installed in your system you can skip this step. We strongly recommend that you install also the SAPLink plugins. [Click here](https://www.assembla.com/spaces/saplink/wiki/Home)  to view the SAPLink wiki page.
