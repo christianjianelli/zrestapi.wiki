@@ -4,4 +4,4 @@
 
 * [Usage](https://github.com/christianjianelli/zrestapi/wiki/Usage)
 
-* [User Switch](https://github.com/christianjianelli/zrestapi/wiki/User Switch)
+* [User Switch](https://github.com/christianjianelli/zrestapi/wiki/User-Switch)
