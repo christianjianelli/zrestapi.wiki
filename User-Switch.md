@@ -14,23 +14,26 @@ Check Internet User credentials -> Get the corresponding Dialog User -> Perform 
 
 ### Initial Setup
 
-1. Create the Business Object ZUSWIU as shown in the figure 1 using the transaction SWO1.
+**Create the Business Object ZUSWIU as shown in the figure 1 using the transaction SWO1.**
 
 ![Business Object ZUSWIU](http://www.isinitial.org/img/swo1.png)
 
 Figure 1 - create the business object
 
-2.  Create the address group ZUSW in the table TSAD7 as shown in the figure 2 using the transaction SM30.
+
+**Create the address group ZUSW in the table TSAD7 as shown in the figure 2 using the transaction SM30.**
 
 ![Address Group ZUSW](http://www.isinitial.org/img/sm30_tsad7.png)
 
 Figure 2 - create the address group ZUSW
 
-3. Create a new entry in table TSADRV as shown in the figure 3 using the transaction SM30.
+
+**Create a new entry in table TSADRV as shown in the figure 3 using the transaction SM30.**
 
 ![New entry in table TSADRV](http://www.isinitial.org/img/sm30_tsadrv.png)
 
 Figure 3 - create a new entry in table TSADRV
+
 
 ### Transactions
 
