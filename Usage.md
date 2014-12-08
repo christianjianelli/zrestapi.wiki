@@ -127,3 +127,13 @@ If everything is Ok you will receive the JSON response below.
 	    code: 200,
 	    msg: "Hello Everyone!"
 	}
+
+
+### Implementation of all CRUD methods
+
+The steps described above on our Hello World example, where we implemented the READ method, can be extended to the CREATE, UPDATE and DELETE methods. The only that changes is the interface to be implemented. 
+
+* CREATE - ZIF_REST_RESOURCE_CREATE~CREATE
+* READ   - ZIF_REST_RESOURCE_CREATE~READ
+* UPDATE - ZIF_REST_RESOURCE_CREATE~UPDATE
+* DELETE - ZIF_REST_RESOURCE_CREATE~DELETE   
