@@ -39,3 +39,15 @@ Figure 3 - create a new entry in table TSADRV
 
 * ZTUSW00 - User Switch Setup
 * ZTUSW01 - Internet user password maintenance
+
+### Setting up
+
+ZTUSW00 - User Switch Setup
+
+Execute the transaction ZTUSW00.
+
+![Execute the transaction ZTUSW00](http://www.isinitial.org/img/ZTUSW00_01.JPG)
+
+Create the Internet User and (optionally) setup the user address information.
+
+![Create the Internet User](http://www.isinitial.org/img/ZTUSW00_01.JPG)
