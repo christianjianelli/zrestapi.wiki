@@ -50,4 +50,24 @@ Execute the transaction ZTUSW00.
 
 Create the Internet User and (optionally) setup the user address information.
 
-![Create the Internet User](http://www.isinitial.org/img/ZTUSW00_01.JPG)
+![Create the Internet User](http://www.isinitial.org/img/ZTUSW00_02.JPG)
+
+Setup the Dialog Users that will be available for the user switch
+
+![Setup the Dialog Users](http://www.isinitial.org/img/ZTUSW00_03.JPG)
+
+![Setup the Dialog Users](http://www.isinitial.org/img/ZTUSW00_04.JPG)
+
+![Setup the password](http://www.isinitial.org/img/ZTUSW00_04B.JPG)
+
+Setup the User Assignment (Internet User -> Dialog User)
+
+![Setup the User Assignment](http://www.isinitial.org/img/ZTUSW00_05.JPG)
+
+![Setup the User Assignment](http://www.isinitial.org/img/ZTUSW00_06.JPG)
+
+ 
+
+
+
+
