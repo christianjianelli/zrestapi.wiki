@@ -6,11 +6,11 @@ Optionally, for your first tests, you can go to the Logon Data tab and inform Cl
 
 Save, go back to the previous screen, right click the service and activate it.
 
-![ICF service creation](http://www.isinitial.org/img/ICF.jpg)
+![ICF service creation](http://jianelli.com.br/isinitial/img/ICF.jpg)
 
 Figure 1 - Create the ICF service
 
-![ICF service activation](http://www.isinitial.org/img/ICF2.jpg)
+![ICF service activation](http://jianelli.com.br/isinitial/img/ICF2.jpg)
 
 Figure 2 - Activate the ICF service
 
@@ -29,7 +29,7 @@ The text that goes after the `ZCL_REST_RESOURCE_`, in this case `HELLO_WORLD`, d
 
 Go to the Interfaces tab and inform the `ZIF_REST_RESOURCE_READ` interface as shown in the figure 3.
 
-![Hello World example step #1](http://www.isinitial.org/img/HelloWorld1.jpg)
+![Hello World example step #1](http://jianelli.com.br/isinitial/img/HelloWorld1.jpg)
 
 Figure 3 - Implementing the interface
 
@@ -51,7 +51,7 @@ Go to the Methods tab and implement the method `ZIF_REST_RESOURCE_READ~READ` wit
 
 	ENDMETHOD.
 
-![Hello World example step #2](http://www.isinitial.org/img/HelloWorld2.jpg)
+![Hello World example step #2](http://jianelli.com.br/isinitial/img/HelloWorld2.jpg)
 
 Figure 4 - Implementing the interface method
 
@@ -71,7 +71,7 @@ If everything is Ok you will receive the JSON response below.
 	    msg: "Hello World"
 	}
 
-![Hello World example step #3](http://www.isinitial.org/img/HelloWorld3.jpg)
+![Hello World example step #3](http://jianelli.com.br/isinitial/img/HelloWorld3.jpg)
 
 Figure 5 - Test your service
 
